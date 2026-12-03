@@ -1,0 +1,14 @@
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+Thumbs.db
+desktop.ini
+.DS_Store
+.env
+.env.*
+.gitcookies
+credentials.json
+service-account*.json
+*.tmp
+*.zip
