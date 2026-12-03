@@ -33,8 +33,6 @@ An interactive scientific atlas integrating global bathymetry, seabed slope and 
 
 **Satellite-derived nightlights and population dynamics**
 
-![Global Nightlight Change](figures/nightlights/01_global_nightlights.png)
-
 An exploration of coastal environmental change through nighttime illumination (2000–2013) and population count differences (2000–2015), including a regional case study of Shanghai and the Yangtze River estuary.
 
 - Temporal raster differencing.
@@ -113,3 +111,4 @@ Developed in MB5370 - Techniques in Marine Science 1 at James Cook University, a
 ---
 
 *Marine ecology · Spatial analysis · Remote sensing · Scientific computing*
+
